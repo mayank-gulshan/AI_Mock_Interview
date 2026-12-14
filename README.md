@@ -59,7 +59,7 @@ The Android client authenticates with the Spring Boot backend using JWT. The bac
 
 ## 📥 Download
 
-[Download APK](https://drive.google.com/file/d/1wI6Ph6hgQpUPRjiwZEbCMYZiR7lMeUUN/view?usp=sharing)
+[Download APK](https://drive.google.com/file/d/1wBp6mqXDtHzCiivN8G6DffrfxbSGiK7A/view?usp=sharing)
 
 ## 🚀 Getting Started
 
